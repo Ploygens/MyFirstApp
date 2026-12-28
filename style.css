@@ -1,0 +1,40 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333333;
+    text-align: center;
+    padding-top: 100px;
+    margin: 0;
+}
+
+h1 {
+    color: #2563eb; /* A nice professional blue */
+    font-size: 36px;
+}
+
+p {
+    font-size: 18px;
+    color: #555555;
+    background-color: #ffffff;
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 8px; /* Rounds the corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8; /* Darker blue when you hover over it */
+}
